@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pig Page</title>
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background-color: #fef3e2;
+      font-family: sans-serif;
+    }
+    h1 {
+      color: #d4607a;
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello, Pig!</h1>
+
+  <!-- SVG Pig -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+    <!-- Body -->
+    <ellipse cx="150" cy="185" rx="95" ry="80" fill="#f4a0b0"/>
+    <!-- Head -->
+    <circle cx="150" cy="110" r="65" fill="#f4a0b0"/>
+    <!-- Left ear -->
+    <ellipse cx="100" cy="60" rx="22" ry="28" fill="#e07090" transform="rotate(-15 100 60)"/>
+    <!-- Right ear -->
+    <ellipse cx="200" cy="60" rx="22" ry="28" fill="#e07090" transform="rotate(15 200 60)"/>
+    <!-- Inner left ear -->
+    <ellipse cx="100" cy="60" rx="12" ry="17" fill="#f4a0b0" transform="rotate(-15 100 60)"/>
+    <!-- Inner right ear -->
+    <ellipse cx="200" cy="60" rx="12" ry="17" fill="#f4a0b0" transform="rotate(15 200 60)"/>
+    <!-- Snout -->
+    <ellipse cx="150" cy="130" rx="30" ry="22" fill="#e07090"/>
+    <!-- Nostrils -->
+    <ellipse cx="140" cy="132" rx="7" ry="8" fill="#c05070"/>
+    <ellipse cx="160" cy="132" rx="7" ry="8" fill="#c05070"/>
+    <!-- Eyes -->
+    <circle cx="128" cy="98" r="10" fill="white"/>
+    <circle cx="172" cy="98" r="10" fill="white"/>
+    <circle cx="130" cy="100" r="5" fill="#333"/>
+    <circle cx="174" cy="100" r="5" fill="#333"/>
+    <!-- Eye shine -->
+    <circle cx="132" cy="97" r="2" fill="white"/>
+    <circle cx="176" cy="97" r="2" fill="white"/>
+    <!-- Smile -->
+    <path d="M 130 148 Q 150 162 170 148" stroke="#c05070" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- Legs -->
+    <rect x="90" y="245" width="30" height="45" rx="12" fill="#f4a0b0"/>
+    <rect x="135" y="250" width="30" height="45" rx="12" fill="#f4a0b0"/>
+    <rect x="175" y="245" width="30" height="45" rx="12" fill="#f4a0b0"/>
+    <!-- Tail -->
+    <path d="M 245 175 Q 275 160 265 185 Q 255 210 275 205" stroke="#e07090" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </svg>
+</body>
+</html>
